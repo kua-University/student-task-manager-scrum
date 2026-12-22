@@ -5,6 +5,15 @@
 To build a simple application that helps university students organize academic tasks, manage assignment deadlines, and track their progress.
 
 ## Scrum Team
+## Scrum Team
+
+| Accountability / Team | Member | GitHub username |
+|---|---|---|
+| Product Owner | [Amanuel Tedila| [@Amanu-Ted] |
+| Scrum Master | [Basleel Wondimagegn] | [@bython17] |
+| Development Team 1 | [Amanuel Yohannes] | [@Amanuelyohannes-03] |
+| Development Team 1 | [Biruk Alemseged] | [@ |
+| Development Team 2 | [Ebisa Hussein] | [@eba-hub] |
 
 ### Product Owner
 Responsible for defining the product goal and prioritizing the product backlog.
